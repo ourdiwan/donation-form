@@ -1,0 +1,10 @@
+{
+  // The demo Worker. Secrets: `wrangler secret put STRIPE_TEST_SECRET_KEY` (and the others in worker.ts);
+  // locally, put them in example/.dev.vars (gitignored).
+  "name": "donation-form-example",
+  "main": "worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "dist", "binding": "ASSETS" },
+  "observability": { "enabled": true },
+}

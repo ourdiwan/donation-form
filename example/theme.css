@@ -1,0 +1,14 @@
+/* Tailwind + HeroUI, then the brand: HeroUI is themed only through its variables. */
+@import "tailwindcss" source(none);
+@source "./";
+@source "../src/client";
+@import "@heroui/styles";
+
+:root {
+  --accent: #0f766e;
+  --accent-foreground: #ffffff;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --radius: 0.625rem;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
